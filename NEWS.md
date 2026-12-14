@@ -8,12 +8,6 @@
 * Automatically migrate tags\_enabled setting from mod-configuration to mod-settings [MODSET-47](https://folio-org.atlassian.net/browse/MODSET-47)
 * Unintentional revert: Revert "Make numberingSystem optional in `/locale`" [MODSET-44](https://folio-org.atlassian.net/browse/MODSET-44)
 
-## 1.3.3
-* Use "modulePermissions" for `POST /_/tenant` [MODSET-51](https://folio-org.atlassian.net/browse/MODSET-51)
-
-## 1.3.2
-* Automatically migrate tags_enabled setting from mod-configuration to mod-settings [MODSET-47](https://folio-org.atlassian.net/browse/MODSET-47)
-
 ## 1.3.1
 * Make numberingSystem optional in `/locale` [MODSET-44](https://folio-org.atlassian.net/browse/MODSET-44)
 
