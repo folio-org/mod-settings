@@ -1,3 +1,6 @@
+## 1.3.6
+* Set archives expiration scope to authority-storage.manage [MODSET-48](https://folio-org.atlassian.net/browse/MODSET-48)
+
 ## 1.3.5
 * Vertx 5.2.4 fixing Netty/Jackson vulns [MODSET-57](https://folio-org.atlassian.net/jira/browse/MODSET-57)
 
