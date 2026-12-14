@@ -1,3 +1,6 @@
+## 1.3.5
+* Vertx 5.2.4 fixing Netty/Jackson vulns [MODSET-57](https://folio-org.atlassian.net/jira/browse/MODSET-57)
+
 ## 1.3.4
 * Make numberingSystem optional in `/locale` [MODSET-44](https://folio-org.atlassian.net/browse/MODSET-44), [MODSET-53](https://folio-org.atlassian.net/browse/MODSET-53) 
 
