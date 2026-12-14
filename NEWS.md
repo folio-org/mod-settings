@@ -1,5 +1,6 @@
 ## 1.4.0-SNAPSHOT
-* Automatically migrate tags_enabled setting from mod-configuration to mod-settings [MODSET-47](https://folio-org.atlassian.net/browse/MODSET-47)
+* Automatically migrate tags\_enabled setting from mod-configuration to mod-settings [MODSET-47](https://folio-org.atlassian.net/browse/MODSET-47)
+* Fix MODSET-44 numbering system migration version [MODSET-53](https://folio-org.atlassian.net/jira/browse/MODSET-53)
 
 ## 1.3.1
 * Make numberingSystem optional in `/locale` [MODSET-44](https://folio-org.atlassian.net/browse/MODSET-44)

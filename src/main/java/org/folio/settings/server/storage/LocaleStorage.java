@@ -20,7 +20,7 @@ import org.folio.util.PercentCodec;
 public class LocaleStorage {
 
   private static final SemVer SEM_VER_1_3_0 = new SemVer("1.3.0");
-  private static final SemVer SEM_VER_1_3_1 = new SemVer("1.3.1");
+  private static final SemVer SEM_VER_1_3_4 = new SemVer("1.3.4");
 
   private final TenantPgPool pool;
 
@@ -107,7 +107,7 @@ public class LocaleStorage {
           .onComplete(x -> webClient.close());
     }
 
-    if (oldSemVersion.compareTo(SEM_VER_1_3_1) < 0) {
+    if (oldSemVersion.compareTo(SEM_VER_1_3_4) < 0) {
       future = future.compose(x -> allowNullInNumberingSystem());
     }
 
