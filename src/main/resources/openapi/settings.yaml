@@ -11,7 +11,7 @@ paths:
       operationId: getBaseUrl
       responses:
         "200":
-          description: Front-end user interface URL without tailing slash
+          description: Front-end user interface URL without trailing slash
           content:
             application/json:
               schema:
